@@ -16,7 +16,5 @@ public class LoginOrganHRM extends BaseClass {
 		LoginPage loginHRM = PageFactory.initElements(driver,LoginPage.class);
 		loginHRM.login_EasyCal(excel.getStringData("LoginHRM", 0, 0),excel.getStringData("LoginHRM",0,1));
 		Thread.sleep(5000);
-	}
-	
-	
+	}	
 }

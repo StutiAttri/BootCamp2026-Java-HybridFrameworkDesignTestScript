@@ -20,13 +20,13 @@ public class ConfigDataProvider {
 		}
 		
 		public String getBrowser() {
-			String path = pro.getProperty("FireFoxDriver");
+			String path = pro.getProperty("Browser");
 			return path;
 		}
 		
 		
 		public String getAppURL() {
-			String Url = pro.getProperty("baseURL");
+			String Url = pro.getProperty("AppUrl");
 			return Url;
 		}
 	}

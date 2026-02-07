@@ -10,7 +10,7 @@ import org.apache.poi.xssf.usermodel.XSSFWorkbook;
 public class ExcelDataReader {
 	XSSFWorkbook wb;
 	public ExcelDataReader() {
-		File src = new File("./HybridFrameworkDesignTestScript/TestData/TestData.xlsx");
+		File src = new File("./TestData/TestData.xlsx");
 		try {
 			FileInputStream fis = new FileInputStream(src);
 			wb = new XSSFWorkbook(fis);
